@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #F6F4E8;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #4A5D4E;
+    margin-bottom: 20px;
+}
+
+.input-section {
+    background-color: #C0E1D2;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 40px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.input-section p {
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+input[type="text"] {
+    padding: 10px 15px;
+    border: 1px solid #C0E1D2;
+    border-radius: 6px;
+    flex: 1;
+}
+
+input[type="submit"] {
+    background-color: #4A5D4E;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+input[type="submit"]:hover {
+    background-color: #38463a;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+.ticket-main {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.ticket-container {
+    background-color: #E5EEE4;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    border-radius: 8px;
+    align-items: center;
+    transition: transform 0.1s;
+}
+
+.ticket-container:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.ticket-no {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+button.delete-btn {
+    border: 0;
+    border-radius: 6px;
+    padding: 8px 16px;
+    background-color: #DC9B9B;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+button.delete-btn:hover {
+    opacity: 0.8;
+}
